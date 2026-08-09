@@ -23,13 +23,13 @@
 <!-- PR-STATS:START -->
 | signal | value |
 | --- | --- |
-| Public repositories with merged PRs | **124** |
-| Public repositories with open PRs | **100** |
+| Public repositories with merged PRs | **125** |
+| Public repositories with open PRs | **99** |
 | Biggest repo with my merged PR | [openclaw/openclaw](https://github.com/openclaw/openclaw) - 386k stars |
 | Best star-target PR | [fix(gateway): keep channels stopped during shutdown and reload](https://github.com/openclaw/openclaw/pull/104811) |
-| Latest merged PR | [fix(download): finalize completed range resumes](https://github.com/invoke-ai/InvokeAI/pull/9432) - 2026-08-08 |
+| Latest merged PR | [fix: show renamed files in git status](https://github.com/bgreenwell/lstr/pull/77) - 2026-08-09 |
 
-<sub>Auto-parsed from GitHub Search, one representative PR per public base repository. Last updated 2026-08-08.</sub>
+<sub>Auto-parsed from GitHub Search, one representative PR per public base repository. Last updated 2026-08-09.</sub>
 <!-- PR-STATS:END -->
 
 ## Top languages
@@ -37,14 +37,14 @@
 <!-- LANG-STATS:START -->
 | language | share |
 | --- | --- |
-| Rust | `#####-----` 53.9% |
-| Python | `#---------` 14.4% |
-| TypeScript | `#---------` 14.2% |
-| JavaScript | `#---------` 11.1% |
-| Lua | `#---------` 3.7% |
-| Java | `#---------` 2.7% |
+| Rust | `#######---` 74.8% |
+| Python | `#---------` 7.9% |
+| TypeScript | `#---------` 7.7% |
+| JavaScript | `#---------` 6.0% |
+| Lua | `#---------` 2.0% |
+| Java | `#---------` 1.5% |
 
-<sub>Auto-parsed from owned public repositories. Last updated 2026-08-08.</sub>
+<sub>Auto-parsed from owned public repositories. Last updated 2026-08-09.</sub>
 <!-- LANG-STATS:END -->
 
 ## Field notes
