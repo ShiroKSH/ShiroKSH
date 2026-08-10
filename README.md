@@ -23,11 +23,11 @@
 <!-- PR-STATS:START -->
 | signal | value |
 | --- | --- |
-| Public repositories with merged PRs | **125** |
-| Public repositories with open PRs | **99** |
+| Public repositories with merged PRs | **126** |
+| Public repositories with open PRs | **98** |
 | Biggest repo with my merged PR | [openclaw/openclaw](https://github.com/openclaw/openclaw) - 386k stars |
 | Best star-target PR | [fix(gateway): keep channels stopped during shutdown and reload](https://github.com/openclaw/openclaw/pull/104811) |
-| Latest merged PR | [fix: show renamed files in git status](https://github.com/bgreenwell/lstr/pull/77) - 2026-08-09 |
+| Latest merged PR | [fix: exclude missing workers from new dispatches](https://github.com/locustio/locust/pull/3489) - 2026-08-10 |
 
 <sub>Auto-parsed from GitHub Search, one representative PR per public base repository. Last updated 2026-08-10.</sub>
 <!-- PR-STATS:END -->
