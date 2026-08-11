@@ -1,59 +1,24 @@
 <h1 align="center">Kushida / ShiroKSH</h1>
 
 <p align="center">
-  <i>bugs, edge cases, OSS PRs, suspicious console logs</i>
+  Developer: Rust, TypeScript, Python, and GLua.
 </p>
 
 <p align="center">
-  <code>GLua</code>
-  <code>TypeScript</code>
-  <code>Rust</code>
-  <code>Go</code>
-  <code>Lua</code>
+  I build tools, poke at runtimes, and fix the bugs hiding just past the happy path.
 </p>
 
-<p align="center">
-  small fixes, weird crashes, public PR receipts
-</p>
+## Building
+
+[**rustferry**](https://github.com/ShiroKSH/rustferry) &mdash; Rust-only mobile apps for Android and iOS, without maintaining Gradle or Xcode projects.
+
+## One good receipt
+
+[**Facepunch / Garry's Mod &mdash; Fix TTT state and report chunking**](https://github.com/Facepunch/garrysmod/pull/2501)<br>
+Stopped state leaking between weapon and entity instances, then fixed oversized round reports losing their final chunk. Merged upstream.
 
 ---
 
-## Pull request signal
-
-<!-- PR-STATS:START -->
-| signal | value |
-| --- | --- |
-| Public repositories with merged PRs | **127** |
-| Public repositories with open PRs | **97** |
-| Biggest repo with my merged PR | [openclaw/openclaw](https://github.com/openclaw/openclaw) - 386k stars |
-| Best star-target PR | [fix(gateway): keep channels stopped during shutdown and reload](https://github.com/openclaw/openclaw/pull/104811) |
-| Latest merged PR | [Fix audio and state edge cases](https://github.com/kyutai-labs/pocket-tts/pull/210) - 2026-08-11 |
-
-<sub>Auto-parsed from GitHub Search, one representative PR per public base repository. Last updated 2026-08-11.</sub>
-<!-- PR-STATS:END -->
-
-## Top languages
-
-<!-- LANG-STATS:START -->
-| language | share |
-| --- | --- |
-| Rust | `#######---` 74.8% |
-| Python | `#---------` 7.9% |
-| TypeScript | `#---------` 7.7% |
-| JavaScript | `#---------` 6.1% |
-| Lua | `#---------` 2.0% |
-| Java | `#---------` 1.5% |
-
-<sub>Auto-parsed from owned public repositories. Last updated 2026-08-11.</sub>
-<!-- LANG-STATS:END -->
-
-## Field notes
-
-- GLua/GMod bugs, odd entity state, net payloads, stale references.
-- App edges: IPC, auth drift, file paths, platform-specific breakage.
-- OSS drive-by fixes: small diffs, real crashes gone.
-- Current lane: bug PRs, stability patches, security footguns.
-
 <p align="center">
-  <b>current status:</b> probably fixing the thing that only breaks on someone else's machine
+  <i>Usually somewhere between "that can't happen" and the line of code proving it can.</i>
 </p>
