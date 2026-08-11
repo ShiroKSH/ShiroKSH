@@ -29,7 +29,7 @@
 | Best star-target PR | [fix(gateway): keep channels stopped during shutdown and reload](https://github.com/openclaw/openclaw/pull/104811) |
 | Latest merged PR | [fix: exclude missing workers from new dispatches](https://github.com/locustio/locust/pull/3489) - 2026-08-10 |
 
-<sub>Auto-parsed from GitHub Search, one representative PR per public base repository. Last updated 2026-08-10.</sub>
+<sub>Auto-parsed from GitHub Search, one representative PR per public base repository. Last updated 2026-08-11.</sub>
 <!-- PR-STATS:END -->
 
 ## Top languages
@@ -44,7 +44,7 @@
 | Lua | `#---------` 2.0% |
 | Java | `#---------` 1.5% |
 
-<sub>Auto-parsed from owned public repositories. Last updated 2026-08-10.</sub>
+<sub>Auto-parsed from owned public repositories. Last updated 2026-08-11.</sub>
 <!-- LANG-STATS:END -->
 
 ## Field notes
