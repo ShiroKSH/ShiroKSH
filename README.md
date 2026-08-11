@@ -23,11 +23,11 @@
 <!-- PR-STATS:START -->
 | signal | value |
 | --- | --- |
-| Public repositories with merged PRs | **126** |
-| Public repositories with open PRs | **98** |
+| Public repositories with merged PRs | **127** |
+| Public repositories with open PRs | **97** |
 | Biggest repo with my merged PR | [openclaw/openclaw](https://github.com/openclaw/openclaw) - 386k stars |
 | Best star-target PR | [fix(gateway): keep channels stopped during shutdown and reload](https://github.com/openclaw/openclaw/pull/104811) |
-| Latest merged PR | [fix: exclude missing workers from new dispatches](https://github.com/locustio/locust/pull/3489) - 2026-08-10 |
+| Latest merged PR | [Fix audio and state edge cases](https://github.com/kyutai-labs/pocket-tts/pull/210) - 2026-08-11 |
 
 <sub>Auto-parsed from GitHub Search, one representative PR per public base repository. Last updated 2026-08-11.</sub>
 <!-- PR-STATS:END -->
