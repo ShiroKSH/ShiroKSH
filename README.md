@@ -1,17 +1,17 @@
 <img src="./assets/night-run.svg" width="100%" alt="ShiroKSH" />
 
-## Кирилл, разработчик из Ярославля
+## Кирилл, fullstack-разработчик
 
 Делаю сайты для бизнеса. Клиент может выбрать услугу, отправить фото для оценки или записаться на замер. Команда получает заявки в Telegram.
 
 В моём QR-меню для кафе гости выбирают язык и ищут блюда по составу. Администратор сам меняет цены и отмечает, что закончилось на кухне.
 
-Напишите на [kushidashiro@gmail.com](mailto:kushidashiro@gmail.com). В Ярославле могу встретиться лично.
+Обсудить проект можно по почте [kushidashiro@gmail.com](mailto:kushidashiro@gmail.com).
 
 <details>
 <summary>English</summary>
 
-I'm Kirill, a developer based in Yaroslavl. I build websites, booking forms and admin tools. [Email me](mailto:kushidashiro@gmail.com) to discuss a project.
+I'm Kirill, a full-stack developer. I build websites, booking forms and admin tools. [Email me](mailto:kushidashiro@gmail.com) to discuss a project.
 
 - [Можно дома](https://shiroksh.github.io/mozhno-doma/) helps volunteers repack food boxes for people who can't cook or refrigerate food. It works offline.
 - [RustTake](https://shiroksh.github.io/RustTake/) saves the last 30 seconds of your screen on Windows. Trim the clip, hide sensitive details and export a GIF or MP4.
