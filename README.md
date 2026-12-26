@@ -1,62 +1,42 @@
 <img src="./assets/night-run.svg" width="100%" alt="ShiroKSH" />
 
+## Кирилл, разработчик из Ярославля
+
+Делаю сайты для бизнеса. Клиент может выбрать услугу, отправить фото для оценки или записаться на замер. Команда получает заявки в Telegram.
+
+В моём QR-меню для кафе гости выбирают язык и ищут блюда по составу. Администратор сам меняет цены и отмечает, что закончилось на кухне.
+
+Напишите на [kushidashiro@gmail.com](mailto:kushidashiro@gmail.com). В Ярославле могу встретиться лично.
+
 <details>
 <summary>English</summary>
 
-In GTA San Andreas, the car kept snapping backwards. Turns out [the camera was getting ahead of it](https://github.com/xKumorio/ModernCore/pull/4).
+I'm Kirill, a developer based in Yaroslavl. I build websites, booking forms and admin tools. [Email me](mailto:kushidashiro@gmail.com) to discuss a project.
 
-I write game mods and build web apps with TypeScript. I work with Moscow’s competitive programming team and study applied mathematics and computer science in the AI360 program at MIPT.
+- [Можно дома](https://shiroksh.github.io/mozhno-doma/) helps volunteers repack food boxes for people who can't cook or refrigerate food. It works offline.
+- [RustTake](https://shiroksh.github.io/RustTake/) saves the last 30 seconds of your screen on Windows. Trim the clip, hide sensitive details and export a GIF or MP4.
+- [RustFerry](https://shiroksh.github.io/rustferry/) builds Android and iOS apps from a Rust project. I used it to build the [Stream Tube Android client](https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop/pull/201).
 
-### <img src="./assets/stripes.svg" alt="" /> Projects
-
-- My [Rust plugin for SA-MP](https://github.com/ShiroKSH/Stabilization-SAMP-Rust) splits geometry calculations in GTA San Andreas across multiple CPU cores.
-- [Server Status Bot](https://github.com/ShiroKSH/server-status-bot) shows the current map, ping and a four-hour player count graph. You can join a Garry’s Mod server straight from Discord.
-- [RustFerry](https://github.com/ShiroKSH/rustferry) builds Android and iOS apps from one Rust project.
-
-### <img src="./assets/stripes.svg" alt="" /> Experience
-
-<b>T-Bank</b><br>
-I built an ML module in C++, Go and Python to answer common customer questions. I trained the model on NVIDIA H200 GPUs.
-
-<b>[Solum](https://github.com/solum-eco)</b><br>
-I built four Next.js sites and their backends, plus a Discord bot for a community of around 2,000 people.
-
-<b>Yufu</b><br>
-I wrote GLua scripts for Garry’s Mod and built two C++ libraries to improve performance.
-
-### <img src="./assets/stripes.svg" alt="" /> Open source
-
-Maintainers of 159 public repositories have merged [488 of my pull requests](https://github.com/search?q=is%3Apr+author%3AShiroKSH+is%3Amerged+is%3Apublic+-user%3AShiroKSH&type=pullrequests).
-
-- In [Garry’s Mod](https://github.com/Facepunch/garrysmod/pull/2501), I gave each health station in TTT its own recharge timer.
-- In [DarkRP](https://github.com/FPtje/DarkRP/pull/3306), I fixed a bug that could wipe out half a shipment if the second crate failed to spawn.
+I built four Next.js sites and a Discord bot for [Solum](https://github.com/solum-eco). At T-Bank I trained a model to answer common customer questions. I also contribute to [Qwik](https://github.com/QwikDev/qwik/pull/8902) and [Garry’s Mod](https://github.com/Facepunch/garrysmod/pull/2501).
 
 </details>
 
-В GTA San Andreas машина дёргалась назад. Оказалось, [камера убегала вперёд](https://github.com/xKumorio/ModernCore/pull/4).
+### <img src="./assets/stripes.svg" alt="" /> Что можно попробовать
 
-Пишу моды для игр и делаю веб-приложения на TypeScript. Работаю со сборной Москвы по информатике. Учусь в МФТИ на программе AI360 по прикладной математике и информатике.
+[Можно дома](https://shiroksh.github.io/mozhno-doma/) помогает волонтёрам собирать продуктовые наборы. Попробуйте учебную смену. В трёх домах отключили электричество, и часть еды нельзя приготовить. Приложение подскажет, что переложить, чтобы выдать четыре набора вместо двух.
 
-### <img src="./assets/stripes.svg" alt="" /> Мои проекты
+[RustTake](https://shiroksh.github.io/RustTake/) сохраняет последние 30 секунд с экрана Windows. Если поймали баг, можно сразу обрезать запись, скрыть личные данные и отправить GIF или MP4.
 
-- [Плагин для SA-MP на Rust](https://github.com/ShiroKSH/Stabilization-SAMP-Rust) распределяет обработку геометрии в GTA San Andreas между ядрами процессора.
-- [Server Status Bot](https://github.com/ShiroKSH/server-status-bot) показывает карту, пинг и график онлайна за четыре часа. Зайти на сервер Garry’s Mod можно прямо из Discord.
-- [RustFerry](https://github.com/ShiroKSH/rustferry) собирает приложения под Android и iOS из одного проекта на Rust.
+[RustFerry](https://shiroksh.github.io/rustferry/) собирает приложения под Android и iOS из одного проекта на Rust. С его помощью я сделал [Android-клиент для Stream Tube](https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop/pull/201).
 
-### <img src="./assets/stripes.svg" alt="" /> Опыт
+### <img src="./assets/stripes.svg" alt="" /> Веб и машинное обучение
 
-<b>Т-Банк</b><br>
-Написал ML-модуль на C++, Go и Python для ответов на частые вопросы клиентов. Модель обучал на NVIDIA H200.
+Для [Solum](https://github.com/solum-eco) разработал четыре сайта на Next.js, серверную часть и Discord-бота для сообщества примерно из 2 000 человек. В Т-Банке обучал модель отвечать на частые вопросы клиентов.
 
-<b>[Solum](https://github.com/solum-eco)</b><br>
-Разработал четыре сайта на Next.js и бэкенд для каждого. Написал Discord-бота для сообщества, где было около 2 000 участников.
-
-<b>Yufu</b><br>
-Писал скрипты на GLua для Garry’s Mod. Чтобы ускорить игру, разработал две библиотеки на C++.
+[Viral Moment Clipper](https://github.com/ShiroKSH/viral-moment-clipper) распознаёт речь на компьютере, находит в длинной записи фрагменты для коротких роликов и объясняет свой выбор.
 
 ### <img src="./assets/stripes.svg" alt="" /> Open source
 
-В 159 открытых репозиториях приняли [488 моих PR](https://github.com/search?q=is%3Apr+author%3AShiroKSH+is%3Amerged+is%3Apublic+-user%3AShiroKSH&type=pullrequests).
+В [Qwik](https://github.com/QwikDev/qwik/pull/8902) исправил генерацию статических страниц для адресов без слеша на конце. В [ModernCore для GTA San Andreas](https://github.com/xKumorio/ModernCore/pull/4) разобрался, почему машина дёргалась назад. Оказалось, камера убегала вперёд.
 
-- В [Garry’s Mod](https://github.com/Facepunch/garrysmod/pull/2501) дал каждой лечебной станции в режиме TTT свой таймер перезарядки.
-- В [DarkRP](https://github.com/FPtje/DarkRP/pull/3306) исправил баг при разделении груза. Если второй ящик не появлялся, половина предметов пропадала.
+[Больше 500 моих PR приняли в других проектах](https://github.com/search?q=is%3Apr+author%3AShiroKSH+is%3Amerged+is%3Apublic+-user%3AShiroKSH&type=pullrequests)
