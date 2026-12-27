@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source media="(max-width: 911px)" srcset="./assets/compact/code.svg">
-    <img src="./assets/code.svg" alt="Code, C++, C#, Go, Python, Java, Kotlin, Lua, SQL" align="absmiddle">
+    <img src="./assets/code.svg" alt="Code, C, C++, C#, Go, Java, Kotlin, Swift, Python, PHP, Lua, Bash, SQL, HLSL" align="absmiddle">
   </picture><br>
   <picture>
     <source media="(max-width: 911px)" srcset="./assets/compact/rust.svg">
@@ -62,7 +62,7 @@
   </picture><br>
   <picture>
     <source media="(max-width: 911px)" srcset="./assets/compact/games.svg">
-    <img src="./assets/games.svg" alt="Games, Roblox, Luau, Garry's Mod, GLua, Demon Slayer, Tokyo Ghoul" align="absmiddle">
+    <img src="./assets/games.svg" alt="Games, Roblox, Luau, Garry's Mod, GLua" align="absmiddle">
   </picture>
 </p>
 
