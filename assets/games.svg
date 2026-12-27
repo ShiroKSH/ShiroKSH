@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="30" viewBox="0 0 96 30" role="img" aria-label="Games">
+  <rect y="3" width="96" height="24" rx="6" fill="#6941b5"/>
+  <g transform="translate(16 15)" fill="none" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M-4-5h8q2.5 0 3 3l1 5q0 4-3 2L2 2.5h-4L-5 5q-3 2-3-2l1-5q.5-3 3-3Z"/>
+    <path d="M-5-1h3m-1.5-1.5v3M3 0h.1M5-2h.1" stroke-width="1.7"/>
+  </g>
+  <text x="58" y="19.5" text-anchor="middle" fill="#fff" font-family="Arial, sans-serif" font-size="13" font-weight="bold">Games</text>
+</svg>
