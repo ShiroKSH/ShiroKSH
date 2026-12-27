@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="72" height="24" viewBox="0 0 72 24" role="img" aria-label="Web">
+  <rect width="72" height="24" rx="6" fill="#087568"/>
+  <g transform="translate(18 12)" fill="none" stroke="#fff" stroke-width="1.4">
+    <circle r="7"/>
+    <ellipse rx="3.1" ry="7"/>
+    <path d="M-7 0H7"/>
+  </g>
+  <text x="47" y="16.5" text-anchor="middle" fill="#fff" font-family="Arial, sans-serif" font-size="13" font-weight="bold">Web</text>
+</svg>
