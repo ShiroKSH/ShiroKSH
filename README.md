@@ -5,7 +5,7 @@
   </picture><br>
   <picture>
     <source media="(max-width: 911px)" srcset="./assets/compact/rust.svg">
-    <img src="./assets/rust.svg" alt="Rust, Cargo, Serde, clap, windows-rs, Slint, GPUI" align="absmiddle">
+    <img src="./assets/rust.svg" alt="Rust, Cargo, Rayon, Tokio, Serde, clap, windows-rs, Slint, GPUI" align="absmiddle">
   </picture><br>
   <picture>
     <source media="(max-width: 911px)" srcset="./assets/compact/desktop.svg">
